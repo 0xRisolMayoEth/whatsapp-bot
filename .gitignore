@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Database & data runtime
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Logs & OS
+*.log
+.DS_Store

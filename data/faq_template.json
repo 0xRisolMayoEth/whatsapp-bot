@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Jam berapa toko buka?",
+    "answer": "Toko kami buka setiap hari Senin–Sabtu pukul 08.00–17.00 WIB. Minggu dan hari libur nasional tutup.",
+    "category": "operasional"
+  },
+  {
+    "question": "Apakah bisa kirim ke luar kota?",
+    "answer": "Bisa. Kami melayani pengiriman ke seluruh Indonesia via JNE, J&T, dan SiCepat. Ongkir mengikuti tarif ekspedisi sesuai berat dan tujuan.",
+    "category": "pengiriman"
+  },
+  {
+    "question": "Metode pembayaran apa saja yang tersedia?",
+    "answer": "Kami menerima transfer bank (BCA, Mandiri, BRI), QRIS, dan e-wallet (GoPay, OVO, DANA). Pembayaran dilakukan sebelum barang dikirim.",
+    "category": "pembayaran"
+  },
+  {
+    "question": "Berapa lama estimasi pengiriman?",
+    "answer": "Untuk dalam kota 1–2 hari kerja, luar kota 2–5 hari kerja tergantung ekspedisi dan tujuan.",
+    "category": "pengiriman"
+  },
+  {
+    "question": "Apakah ada garansi produk?",
+    "answer": "Produk bergaransi toko 7 hari untuk kerusakan pabrik. Garansi tidak berlaku untuk kerusakan akibat pemakaian.",
+    "category": "garansi"
+  },
+  {
+    "question": "Bagaimana cara memesan?",
+    "answer": "Cukup sebutkan nama produk dan jumlah yang diinginkan lewat chat ini. Admin akan mengonfirmasi total harga dan ongkir sebelum pembayaran.",
+    "category": "pemesanan"
+  },
+  {
+    "question": "Apakah harga bisa nego?",
+    "answer": "Untuk pembelian grosir/jumlah banyak bisa mendapat harga khusus. Silakan sebutkan jumlah yang ingin dipesan agar admin bantu hitungkan.",
+    "category": "harga"
+  },
+  {
+    "question": "Di mana lokasi toko?",
+    "answer": "Toko kami berada di Jl. Contoh No. 123, Jakarta. Bisa juga ambil di tempat (pickup) saat jam operasional.",
+    "category": "operasional"
+  }
+]
